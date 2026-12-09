@@ -126,6 +126,15 @@ def test_repository_owned_catalog_handles_year_rules_and_journals():
     assert toc_query("tacl", 2026) == "toc:db/journals/tacl/tacl14.bht:"
 
 
+def test_catalog_covers_robotics_journals_and_conferences():
+    assert toc_query("ral", 2022) == "toc:db/journals/ral/ral7.bht:"
+    assert toc_query("trob", 2024) == "toc:db/journals/trob/trob40.bht:"
+    assert toc_query("ijrr", 2024) == "toc:db/journals/ijrr/ijrr43.bht:"
+    assert toc_query("scirobotics", 2024) == "toc:db/journals/scirobotics/scirobotics9.bht:"
+    assert toc_query("humanoids", 2024) == "toc:db/conf/humanoids/humanoids2024.bht:"
+    assert years("ral")[0] == 2016
+
+
 def test_builder_rejects_unknown_venue(tmp_path):
     with pytest.raises(ValueError, match="unknown DBLP venues"):
         dblp_build.build(

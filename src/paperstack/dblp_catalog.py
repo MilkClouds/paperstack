@@ -55,9 +55,19 @@ VENUES: dict[str, dict[str, Any]] = {
     "rss": {"dir": "rss", "start": 2015},
     "iros": {"dir": "iros", "start": 2015},
     "icra": {"dir": "icra", "start": 2015},
+    "hri": {"dir": "hri", "start": 2015},
+    "humanoids": {"dir": "humanoids", "start": 2015},
+    "case": {"dir": "case", "start": 2015},
     # Journals
     "tacl": {"dir": "tacl", "start": 2013, "type": "journals", "vol_start": {"year": 2013, "vol": 1}},
     "jmlr": {"dir": "jmlr", "start": 2010, "type": "journals", "vol_start": {"year": 2000, "vol": 1}},
+    # Robotics journals
+    "ral": {"dir": "ral", "start": 2016, "type": "journals", "vol_start": {"year": 2016, "vol": 1}},
+    "trob": {"dir": "trob", "start": 2015, "type": "journals", "vol_start": {"year": 2004, "vol": 20}},
+    "ijrr": {"dir": "ijrr", "start": 2015, "type": "journals", "vol_start": {"year": 1982, "vol": 1}},
+    "scirobotics": {"dir": "scirobotics", "start": 2016, "type": "journals", "vol_start": {"year": 2016, "vol": 1}},
+    "ram": {"dir": "ram", "start": 2015, "type": "journals", "vol_start": {"year": 1994, "vol": 1}},
+    "tase": {"dir": "tase", "start": 2015, "type": "journals", "vol_start": {"year": 2004, "vol": 1}},
 }
 
 
